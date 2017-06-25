@@ -1,9 +1,8 @@
 ## RunConfiguration
 - `git clone https://github.com/Kuangcp/MythRedisClient`
-- `gradle build`
-
-运行 target/下的jar即可
-`还没写完`  23333
+- `gradle shadowJar` 打包得到可执行jar文件
+- `./run.sh` Linux系统直接运行即可
+- Windows系统 双击 `run.bat`
 
 - [技术说明](https://github.com/Kuangcp/MythRedisClient/wiki/Technology)
 - [访问量](https://github.com/Kuangcp/MythRedisClient/graphs/traffic)
