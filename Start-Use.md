@@ -1,5 +1,5 @@
-- `git clone https://github.com/Kuangcp/MythRedisClient`
-- `cd MythRedisClient && ./gradlebaw shadowJar` 打包得到可执行jar文件
+- 下载  ：`git clone https://github.com/Kuangcp/MythRedisClient`
+- 打包得到可执行Jar : `cd MythRedisClient && ./gradlebaw shadowJar` 
 - Linux系统 ： `./run.sh`
 - Windows系统 双击 `run.bat`
 
