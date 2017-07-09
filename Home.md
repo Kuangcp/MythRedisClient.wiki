@@ -1,4 +1,4 @@
-- 下载  ：`git clone https://github.com/Kuangcp/MythRedisClient`
+- 下载  ：`git clone https://github.com/Kuangcp/MythRedisClient` 或者 下载[REALEASE](https://github.com/Kuangcp/MythRedisClient/releases)
 - 打包得到可执行Jar : `cd MythRedisClient && ./gradlebaw shadowJar` 
 - Linux系统 ： `./run.sh`
 - Windows系统 双击 `run.bat`
